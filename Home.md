@@ -12,6 +12,7 @@
 
 ## Repositories
 
+  * https://repo1.maven.org/maven2/org/civis-blockchain/
   * https://oss.sonatype.org/#nexus-search;quick~org.civis-blockchain
   * https://www.npmjs.com/package/blockchain-coop
 
