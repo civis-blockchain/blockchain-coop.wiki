@@ -3,12 +3,13 @@
 *  Define version
 ```
 VERSION_SSM=0.4.3
+TAG_SSM=v${VERSION_SSM}
 ```
 
 *  Prepare git tag
 ```
-git tag -a v${VERSION_SSM} -m "${VERSION_SSM} version"
-git checkout ${VERSION_SSM}
+git tag -a ${TAG_SSM} -m "${VERSION_SSM} version"
+git checkout ${TAG_SSM}
 ```
 
 * Build, tag as latest version and push docker images
@@ -26,12 +27,13 @@ git push origin ${VERSION_SSM}
 *  Define version
 ```
 VERSION_COOP=0.5.0
+TAG_COOP=v${VERSION_COOP}
 ```
 
 *  Prepare git tag
 ```
-git tag -a v${VERSION_COOP} -m "${VERSION_COOP} version"
-git checkout ${VERSION_COOP}
+git tag -a ${TAG_COOP} -m "${VERSION_COOP} version"
+git checkout ${TAG_COOP}
 ```
 
 * Build, tag as latest version and push docker images
