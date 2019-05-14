@@ -1,5 +1,3 @@
-# Coop Rest API
-
 ## Query data
 
 Query data in the blockchain
